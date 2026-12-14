@@ -65,7 +65,7 @@
     "@dnd-kit/sortable": "^7.0.2",
     "@dotenvx/dotenvx": "^1.51.2",
     "@emoji-mart/data": "^1.2.1",
-    "@fast-csv/parse": "^5.0.5",
+    "@fast-csv/parse": "^5.0.8",
     "@fortawesome/fontawesome-svg-core": "^7.1.0",
     "@fortawesome/free-brands-svg-icons": "^7.1.0",
     "@fortawesome/free-solid-svg-icons": "^7.1.0",
